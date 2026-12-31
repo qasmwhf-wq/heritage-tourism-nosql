@@ -1,0 +1,382 @@
+[
+  {
+    "from_site": "S002",
+    "to_site": "S012",
+    "distance_km": 0.031324
+  },
+  {
+    "from_site": "S031",
+    "to_site": "S041",
+    "distance_km": 0.101458
+  },
+  {
+    "from_site": "S001",
+    "to_site": "S011",
+    "distance_km": 0.222504
+  },
+  {
+    "from_site": "S013",
+    "to_site": "S033",
+    "distance_km": 0.260356
+  },
+  {
+    "from_site": "S008",
+    "to_site": "S028",
+    "distance_km": 0.325945
+  },
+  {
+    "from_site": "S014",
+    "to_site": "S034",
+    "distance_km": 0.338036
+  },
+  {
+    "from_site": "S039",
+    "to_site": "S049",
+    "distance_km": 0.404817
+  },
+  {
+    "from_site": "S011",
+    "to_site": "S041",
+    "distance_km": 0.437901
+  },
+  {
+    "from_site": "S001",
+    "to_site": "S041",
+    "distance_km": 0.500575
+  },
+  {
+    "from_site": "S011",
+    "to_site": "S031",
+    "distance_km": 0.525055
+  },
+  {
+    "from_site": "S011",
+    "to_site": "S021",
+    "distance_km": 0.526057
+  },
+  {
+    "from_site": "S001",
+    "to_site": "S031",
+    "distance_km": 0.557713
+  },
+  {
+    "from_site": "S024",
+    "to_site": "S034",
+    "distance_km": 0.557981
+  },
+  {
+    "from_site": "S001",
+    "to_site": "S021",
+    "distance_km": 0.628295
+  },
+  {
+    "from_site": "S004",
+    "to_site": "S014",
+    "distance_km": 0.644836
+  },
+  {
+    "from_site": "S027",
+    "to_site": "S047",
+    "distance_km": 0.677921
+  },
+  {
+    "from_site": "S014",
+    "to_site": "S024",
+    "distance_km": 0.752969
+  },
+  {
+    "from_site": "S023",
+    "to_site": "S033",
+    "distance_km": 0.755321
+  },
+  {
+    "from_site": "S013",
+    "to_site": "S023",
+    "distance_km": 0.785022
+  },
+  {
+    "from_site": "S006",
+    "to_site": "S046",
+    "distance_km": 0.909733
+  },
+  {
+    "from_site": "S021",
+    "to_site": "S041",
+    "distance_km": 0.949788
+  },
+  {
+    "from_site": "S004",
+    "to_site": "S034",
+    "distance_km": 0.959979
+  },
+  {
+    "from_site": "S021",
+    "to_site": "S031",
+    "distance_km": 1.043776
+  },
+  {
+    "from_site": "S020",
+    "to_site": "S038",
+    "distance_km": 1.140773
+  },
+  {
+    "from_site": "S004",
+    "to_site": "S024",
+    "distance_km": 1.150128
+  },
+  {
+    "from_site": "S005",
+    "to_site": "S025",
+    "distance_km": 1.212302
+  },
+  {
+    "from_site": "S009",
+    "to_site": "S029",
+    "distance_km": 1.323148
+  },
+  {
+    "from_site": "S012",
+    "to_site": "S042",
+    "distance_km": 1.744719
+  },
+  {
+    "from_site": "S002",
+    "to_site": "S042",
+    "distance_km": 1.758995
+  },
+  {
+    "from_site": "S005",
+    "to_site": "S015",
+    "distance_km": 1.830649
+  },
+  {
+    "from_site": "S003",
+    "to_site": "S023",
+    "distance_km": 1.910228
+  },
+  {
+    "from_site": "S007",
+    "to_site": "S047",
+    "distance_km": 2.102426
+  },
+  {
+    "from_site": "S007",
+    "to_site": "S027",
+    "distance_km": 2.110212
+  },
+  {
+    "from_site": "S018",
+    "to_site": "S028",
+    "distance_km": 2.25958
+  },
+  {
+    "from_site": "S008",
+    "to_site": "S018",
+    "distance_km": 2.275215
+  },
+  {
+    "from_site": "S003",
+    "to_site": "S033",
+    "distance_km": 2.613562
+  },
+  {
+    "from_site": "S003",
+    "to_site": "S013",
+    "distance_km": 2.692348
+  },
+  {
+    "from_site": "S015",
+    "to_site": "S025",
+    "distance_km": 2.723569
+  },
+  {
+    "from_site": "S003",
+    "to_site": "S043",
+    "distance_km": 2.965266
+  },
+  {
+    "from_site": "S007",
+    "to_site": "S017",
+    "distance_km": 2.999513
+  },
+  {
+    "from_site": "S020",
+    "to_site": "S050",
+    "distance_km": 3.109211
+  },
+  {
+    "from_site": "S023",
+    "to_site": "S043",
+    "distance_km": 3.130894
+  },
+  {
+    "from_site": "S010",
+    "to_site": "S020",
+    "distance_km": 3.178279
+  },
+  {
+    "from_site": "S017",
+    "to_site": "S047",
+    "distance_km": 3.367833
+  },
+  {
+    "from_site": "S010",
+    "to_site": "S038",
+    "distance_km": 3.523419
+  },
+  {
+    "from_site": "S013",
+    "to_site": "S043",
+    "distance_km": 3.575613
+  },
+  {
+    "from_site": "S033",
+    "to_site": "S043",
+    "distance_km": 3.727472
+  },
+  {
+    "from_site": "S017",
+    "to_site": "S027",
+    "distance_km": 3.929568
+  },
+  {
+    "from_site": "S002",
+    "to_site": "S022",
+    "distance_km": 3.957863
+  },
+  {
+    "from_site": "S012",
+    "to_site": "S022",
+    "distance_km": 3.975975
+  },
+  {
+    "from_site": "S038",
+    "to_site": "S050",
+    "distance_km": 4.031089
+  },
+  {
+    "from_site": "S038",
+    "to_site": "S048",
+    "distance_km": 4.510659
+  },
+  {
+    "from_site": "S040",
+    "to_site": "S050",
+    "distance_km": 4.944459
+  },
+  {
+    "from_site": "S019",
+    "to_site": "S049",
+    "distance_km": 5.251613
+  },
+  {
+    "from_site": "S019",
+    "to_site": "S039",
+    "distance_km": 5.36682
+  },
+  {
+    "from_site": "S020",
+    "to_site": "S048",
+    "distance_km": 5.538771
+  },
+  {
+    "from_site": "S010",
+    "to_site": "S050",
+    "distance_km": 5.548187
+  },
+  {
+    "from_site": "S035",
+    "to_site": "S045",
+    "distance_km": 5.623471
+  },
+  {
+    "from_site": "S010",
+    "to_site": "S048",
+    "distance_km": 5.628945
+  },
+  {
+    "from_site": "S022",
+    "to_site": "S042",
+    "distance_km": 5.706229
+  },
+  {
+    "from_site": "S030",
+    "to_site": "S050",
+    "distance_km": 6.031811
+  },
+  {
+    "from_site": "S019",
+    "to_site": "S029",
+    "distance_km": 6.37571
+  },
+  {
+    "from_site": "S029",
+    "to_site": "S030",
+    "distance_km": 6.751219
+  },
+  {
+    "from_site": "S009",
+    "to_site": "S019",
+    "distance_km": 7.426479
+  },
+  {
+    "from_site": "S020",
+    "to_site": "S040",
+    "distance_km": 7.477403
+  },
+  {
+    "from_site": "S001",
+    "to_site": "S042",
+    "distance_km": 7.510511
+  },
+  {
+    "from_site": "S010",
+    "to_site": "S030",
+    "distance_km": 7.549701
+  },
+  {
+    "from_site": "S020",
+    "to_site": "S030",
+    "distance_km": 7.659776
+  },
+  {
+    "from_site": "S006",
+    "to_site": "S036",
+    "distance_km": 7.69908
+  },
+  {
+    "from_site": "S021",
+    "to_site": "S042",
+    "distance_km": 7.70246
+  },
+  {
+    "from_site": "S011",
+    "to_site": "S042",
+    "distance_km": 7.718253
+  },
+  {
+    "from_site": "S031",
+    "to_site": "S042",
+    "distance_km": 7.889642
+  },
+  {
+    "from_site": "S009",
+    "to_site": "S030",
+    "distance_km": 7.893271
+  },
+  {
+    "from_site": "S019",
+    "to_site": "S030",
+    "distance_km": 7.901861
+  },
+  {
+    "from_site": "S041",
+    "to_site": "S042",
+    "distance_km": 7.902589
+  },
+  {
+    "from_site": "S038",
+    "to_site": "S040",
+    "distance_km": 7.945787
+  }
+]

@@ -1,0 +1,311 @@
+[
+  {
+    "guide_id": "G001",
+    "name": "Tour Guide 01",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "site_ids": [
+      "S027",
+      "S032",
+      "S039",
+      "S041"
+    ]
+  },
+  {
+    "guide_id": "G002",
+    "name": "Tour Guide 02",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "site_ids": [
+      "S005",
+      "S006",
+      "S020",
+      "S044"
+    ]
+  },
+  {
+    "guide_id": "G003",
+    "name": "Tour Guide 03",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "site_ids": [
+      "S008",
+      "S020",
+      "S023",
+      "S045",
+      "S046",
+      "S047"
+    ]
+  },
+  {
+    "guide_id": "G004",
+    "name": "Tour Guide 04",
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "site_ids": [
+      "S021",
+      "S028",
+      "S030",
+      "S035",
+      "S042"
+    ]
+  },
+  {
+    "guide_id": "G005",
+    "name": "Tour Guide 05",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "site_ids": [
+      "S012",
+      "S013",
+      "S018",
+      "S021",
+      "S037",
+      "S048"
+    ]
+  },
+  {
+    "guide_id": "G006",
+    "name": "Tour Guide 06",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "site_ids": [
+      "S001",
+      "S022",
+      "S031",
+      "S034",
+      "S038",
+      "S050"
+    ]
+  },
+  {
+    "guide_id": "G007",
+    "name": "Tour Guide 07",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "site_ids": [
+      "S008",
+      "S010",
+      "S036"
+    ]
+  },
+  {
+    "guide_id": "G008",
+    "name": "Tour Guide 08",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "site_ids": [
+      "S001",
+      "S004",
+      "S005",
+      "S013",
+      "S018",
+      "S043",
+      "S044"
+    ]
+  },
+  {
+    "guide_id": "G009",
+    "name": "Tour Guide 09",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "site_ids": [
+      "S003",
+      "S007",
+      "S012",
+      "S015",
+      "S026",
+      "S029",
+      "S033",
+      "S050"
+    ]
+  },
+  {
+    "guide_id": "G010",
+    "name": "Tour Guide 10",
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "site_ids": [
+      "S030",
+      "S035",
+      "S043"
+    ]
+  },
+  {
+    "guide_id": "G011",
+    "name": "Tour Guide 11",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "site_ids": [
+      "S004",
+      "S006",
+      "S009",
+      "S029",
+      "S040"
+    ]
+  },
+  {
+    "guide_id": "G012",
+    "name": "Tour Guide 12",
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "site_ids": [
+      "S017",
+      "S037",
+      "S042"
+    ]
+  },
+  {
+    "guide_id": "G013",
+    "name": "Tour Guide 13",
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "site_ids": [
+      "S002",
+      "S007",
+      "S011",
+      "S017",
+      "S024"
+    ]
+  },
+  {
+    "guide_id": "G014",
+    "name": "Tour Guide 14",
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "site_ids": [
+      "S016",
+      "S022",
+      "S031"
+    ]
+  },
+  {
+    "guide_id": "G015",
+    "name": "Tour Guide 15",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "site_ids": [
+      "S002",
+      "S011",
+      "S025",
+      "S032"
+    ]
+  },
+  {
+    "guide_id": "G016",
+    "name": "Tour Guide 16",
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "site_ids": [
+      "S010",
+      "S019",
+      "S041",
+      "S046",
+      "S049"
+    ]
+  },
+  {
+    "guide_id": "G017",
+    "name": "Tour Guide 17",
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "site_ids": [
+      "S019",
+      "S026",
+      "S033",
+      "S034",
+      "S036",
+      "S039"
+    ]
+  },
+  {
+    "guide_id": "G018",
+    "name": "Tour Guide 18",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "site_ids": [
+      "S003",
+      "S014",
+      "S027",
+      "S028",
+      "S038",
+      "S047",
+      "S049"
+    ]
+  },
+  {
+    "guide_id": "G019",
+    "name": "Tour Guide 19",
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "site_ids": [
+      "S009",
+      "S015",
+      "S016",
+      "S045"
+    ]
+  },
+  {
+    "guide_id": "G020",
+    "name": "Tour Guide 20",
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "site_ids": [
+      "S014",
+      "S023",
+      "S024",
+      "S025",
+      "S040",
+      "S048"
+    ]
+  }
+]

@@ -1,0 +1,143 @@
+# ============================================================
+# Heritage Tourism Platform - NoSQL Project
+# Bonus 2: MongoDB Replica Set and Automatic Failover
+#
+# Isolated local educational deployment.
+# Independent from the original application databases.
+# ============================================================
+
+name: heritage-replica
+
+services:
+
+  # ----------------------------------------------------------
+  # MongoDB Replica Set Member 1
+  # ----------------------------------------------------------
+  mongo-rs1:
+    image: mongo:8.0
+    container_name: heritage-rs1
+    hostname: mongo-rs1
+
+    command:
+      - mongod
+      - --replSet
+      - heritageRS
+      - --bind_ip_all
+      - --port
+      - "27017"
+      - --wiredTigerCacheSizeGB
+      - "0.25"
+
+    ports:
+      - "127.0.0.1:27018:27017"
+
+    volumes:
+      - rs1_data:/data/db
+
+    networks:
+      - replica_net
+
+    healthcheck:
+      test:
+        - CMD
+        - mongosh
+        - --quiet
+        - --eval
+        - "quit(db.adminCommand({ping: 1}).ok === 1 ? 0 : 1)"
+      interval: 10s
+      timeout: 10s
+      retries: 10
+      start_period: 20s
+
+  # ----------------------------------------------------------
+  # MongoDB Replica Set Member 2
+  # ----------------------------------------------------------
+  mongo-rs2:
+    image: mongo:8.0
+    container_name: heritage-rs2
+    hostname: mongo-rs2
+
+    command:
+      - mongod
+      - --replSet
+      - heritageRS
+      - --bind_ip_all
+      - --port
+      - "27017"
+      - --wiredTigerCacheSizeGB
+      - "0.25"
+
+    ports:
+      - "127.0.0.1:27019:27017"
+
+    volumes:
+      - rs2_data:/data/db
+
+    networks:
+      - replica_net
+
+    healthcheck:
+      test:
+        - CMD
+        - mongosh
+        - --quiet
+        - --eval
+        - "quit(db.adminCommand({ping: 1}).ok === 1 ? 0 : 1)"
+      interval: 10s
+      timeout: 10s
+      retries: 10
+      start_period: 20s
+
+  # ----------------------------------------------------------
+  # MongoDB Replica Set Member 3
+  # ----------------------------------------------------------
+  mongo-rs3:
+    image: mongo:8.0
+    container_name: heritage-rs3
+    hostname: mongo-rs3
+
+    command:
+      - mongod
+      - --replSet
+      - heritageRS
+      - --bind_ip_all
+      - --port
+      - "27017"
+      - --wiredTigerCacheSizeGB
+      - "0.25"
+
+    ports:
+      - "127.0.0.1:27020:27017"
+
+    volumes:
+      - rs3_data:/data/db
+
+    networks:
+      - replica_net
+
+    healthcheck:
+      test:
+        - CMD
+        - mongosh
+        - --quiet
+        - --eval
+        - "quit(db.adminCommand({ping: 1}).ok === 1 ? 0 : 1)"
+      interval: 10s
+      timeout: 10s
+      retries: 10
+      start_period: 20s
+
+# ------------------------------------------------------------
+# Dedicated Docker network
+# ------------------------------------------------------------
+networks:
+  replica_net:
+    driver: bridge
+
+# ------------------------------------------------------------
+# Independent persistent storage
+# ------------------------------------------------------------
+volumes:
+  rs1_data:
+  rs2_data:
+  rs3_data:

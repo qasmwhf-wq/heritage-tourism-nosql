@@ -1,0 +1,2090 @@
+[
+  {
+    "review_id": "R001",
+    "booking_id": "B001",
+    "visitor_id": "V029",
+    "site_id": "S001",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Al-Aqsa Mosque, the cultural heritage was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R002",
+    "booking_id": "B002",
+    "visitor_id": "V010",
+    "site_id": "S035",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Nabi Musa, the tour organization made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R003",
+    "booking_id": "B004",
+    "visitor_id": "V092",
+    "site_id": "S003",
+    "rating": 2,
+    "comment": "[Synthetic demo review] Some parts of the tour were disappointing. During my visit to Oak of Mamre, the architectural details could have been better organized.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R004",
+    "booking_id": "B006",
+    "visitor_id": "V192",
+    "site_id": "S040",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Khirbat Sufin, the historical background was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R005",
+    "booking_id": "B008",
+    "visitor_id": "V172",
+    "site_id": "S027",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The experience needs improvement. During my visit to Fatima Khatun Mosque, the tour organization could have been presented more clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R006",
+    "booking_id": "B011",
+    "visitor_id": "V058",
+    "site_id": "S015",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Hisham's Palace, the educational content made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R007",
+    "booking_id": "B016",
+    "visitor_id": "V156",
+    "site_id": "S028",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Irtah Grape Press, the visitor experience was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R008",
+    "booking_id": "B017",
+    "visitor_id": "V012",
+    "site_id": "S017",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Burqin Church, the tour organization made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R009",
+    "booking_id": "B028",
+    "visitor_id": "V051",
+    "site_id": "S015",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Hisham's Palace, the cultural heritage made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R010",
+    "booking_id": "B031",
+    "visitor_id": "V103",
+    "site_id": "S032",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Mar Saba Monastery, the visitor experience was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R011",
+    "booking_id": "B032",
+    "visitor_id": "V198",
+    "site_id": "S049",
+    "rating": 5,
+    "comment": "[Synthetic demo review] This was an outstanding experience. During my visit to Traditional Tomb of Joshua, the guide explanations was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R012",
+    "booking_id": "B033",
+    "visitor_id": "V179",
+    "site_id": "S012",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Church of St. Catherine, the cultural heritage was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R013",
+    "booking_id": "B038",
+    "visitor_id": "V062",
+    "site_id": "S041",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Church of All Nations, the cultural heritage was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R014",
+    "booking_id": "B040",
+    "visitor_id": "V139",
+    "site_id": "S021",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Church of the Holy Sepulchre, the local traditions was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R015",
+    "booking_id": "B041",
+    "visitor_id": "V099",
+    "site_id": "S015",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Hisham's Palace, the local traditions was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R016",
+    "booking_id": "B046",
+    "visitor_id": "V138",
+    "site_id": "S027",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit was reasonably enjoyable. During my visit to Fatima Khatun Mosque, the guide explanations was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R017",
+    "booking_id": "B049",
+    "visitor_id": "V160",
+    "site_id": "S009",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Deir Qala ruins, the architectural details added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R018",
+    "booking_id": "B053",
+    "visitor_id": "V193",
+    "site_id": "S018",
+    "rating": 5,
+    "comment": "[Synthetic demo review] An excellent heritage tourism experience. During my visit to Church of Saint George, Tulkarm, the cultural heritage was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R019",
+    "booking_id": "B054",
+    "visitor_id": "V005",
+    "site_id": "S031",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Church of Mary Magdalene, the tour organization was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R020",
+    "booking_id": "B055",
+    "visitor_id": "V018",
+    "site_id": "S042",
+    "rating": 1,
+    "comment": "[Synthetic demo review] The tour did not meet my expectations. During my visit to Shepherds' Field Chapel, the cultural heritage could have been better organized.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R021",
+    "booking_id": "B056",
+    "visitor_id": "V006",
+    "site_id": "S013",
+    "rating": 2,
+    "comment": "[Synthetic demo review] Some parts of the tour were disappointing. During my visit to Ibrahimi Mosque (Cave of the Patriarchs), the local traditions could have been presented more clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R022",
+    "booking_id": "B057",
+    "visitor_id": "V172",
+    "site_id": "S031",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The overall experience was acceptable. During my visit to Church of Mary Magdalene, the guide explanations was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R023",
+    "booking_id": "B058",
+    "visitor_id": "V180",
+    "site_id": "S030",
+    "rating": 5,
+    "comment": "[Synthetic demo review] The visit was absolutely wonderful. During my visit to Sanniriya Mosque, the guide explanations added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R024",
+    "booking_id": "B061",
+    "visitor_id": "V184",
+    "site_id": "S026",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to St. George Church ruins, Taybeh, the educational content was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R025",
+    "booking_id": "B062",
+    "visitor_id": "V179",
+    "site_id": "S007",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Khirbat Bal'ame, the historical background was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R026",
+    "booking_id": "B066",
+    "visitor_id": "V163",
+    "site_id": "S024",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The overall experience was acceptable. During my visit to Manara Clock Tower, the tour organization was reasonably presented.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R027",
+    "booking_id": "B068",
+    "visitor_id": "V112",
+    "site_id": "S030",
+    "rating": 5,
+    "comment": "[Synthetic demo review] The visit was absolutely wonderful. During my visit to Sanniriya Mosque, the cultural heritage was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R028",
+    "booking_id": "B070",
+    "visitor_id": "V157",
+    "site_id": "S037",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Sanur Citadel, the cultural heritage was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R029",
+    "booking_id": "B071",
+    "visitor_id": "V084",
+    "site_id": "S032",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Mar Saba Monastery, the local traditions was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R030",
+    "booking_id": "B073",
+    "visitor_id": "V003",
+    "site_id": "S036",
+    "rating": 5,
+    "comment": "[Synthetic demo review] This was an outstanding experience. During my visit to Qasr al-Khawaja, the tour organization added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R031",
+    "booking_id": "B074",
+    "visitor_id": "V105",
+    "site_id": "S047",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit was reasonably enjoyable. During my visit to Iraqi Army Martyrs Cemetery, the visitor experience could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R032",
+    "booking_id": "B075",
+    "visitor_id": "V122",
+    "site_id": "S045",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The tour was below my expectations. During my visit to Qumran archaeological site, the visitor experience could have been presented more clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R033",
+    "booking_id": "B076",
+    "visitor_id": "V076",
+    "site_id": "S006",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Al-Bireh Church ruins, the historical background added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R034",
+    "booking_id": "B079",
+    "visitor_id": "V079",
+    "site_id": "S018",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Church of Saint George, Tulkarm, the cultural heritage made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R035",
+    "booking_id": "B080",
+    "visitor_id": "V050",
+    "site_id": "S047",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The overall experience was acceptable. During my visit to Iraqi Army Martyrs Cemetery, the visitor experience was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R036",
+    "booking_id": "B083",
+    "visitor_id": "V078",
+    "site_id": "S012",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Church of St. Catherine, the educational content made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R037",
+    "booking_id": "B085",
+    "visitor_id": "V033",
+    "site_id": "S045",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit was reasonably enjoyable. During my visit to Qumran archaeological site, the historical background was reasonably presented.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R038",
+    "booking_id": "B088",
+    "visitor_id": "V017",
+    "site_id": "S008",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The visit could have been better. During my visit to Shrine of Jacob, the tour organization needed more attention.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R039",
+    "booking_id": "B089",
+    "visitor_id": "V162",
+    "site_id": "S037",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Sanur Citadel, the historical background made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R040",
+    "booking_id": "B090",
+    "visitor_id": "V078",
+    "site_id": "S037",
+    "rating": 5,
+    "comment": "[Synthetic demo review] This was an outstanding experience. During my visit to Sanur Citadel, the historical background added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R041",
+    "booking_id": "B091",
+    "visitor_id": "V196",
+    "site_id": "S036",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Qasr al-Khawaja, the guide explanations added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R042",
+    "booking_id": "B093",
+    "visitor_id": "V151",
+    "site_id": "S020",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Khirbet Sir, the local traditions made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R043",
+    "booking_id": "B094",
+    "visitor_id": "V190",
+    "site_id": "S040",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit was reasonably enjoyable. During my visit to Khirbat Sufin, the architectural details was reasonably presented.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R044",
+    "booking_id": "B095",
+    "visitor_id": "V170",
+    "site_id": "S017",
+    "rating": 5,
+    "comment": "[Synthetic demo review] An excellent heritage tourism experience. During my visit to Burqin Church, the educational content was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R045",
+    "booking_id": "B096",
+    "visitor_id": "V142",
+    "site_id": "S012",
+    "rating": 5,
+    "comment": "[Synthetic demo review] An excellent heritage tourism experience. During my visit to Church of St. Catherine, the cultural heritage made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R046",
+    "booking_id": "B097",
+    "visitor_id": "V116",
+    "site_id": "S027",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The visit could have been better. During my visit to Fatima Khatun Mosque, the cultural heritage needed more attention.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R047",
+    "booking_id": "B099",
+    "visitor_id": "V176",
+    "site_id": "S005",
+    "rating": 2,
+    "comment": "[Synthetic demo review] Some parts of the tour were disappointing. During my visit to Tell es-Sultan, the historical background could have been better organized.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R048",
+    "booking_id": "B100",
+    "visitor_id": "V030",
+    "site_id": "S028",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Irtah Grape Press, the architectural details was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R049",
+    "booking_id": "B101",
+    "visitor_id": "V037",
+    "site_id": "S018",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Church of Saint George, Tulkarm, the guide explanations added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R050",
+    "booking_id": "B102",
+    "visitor_id": "V153",
+    "site_id": "S020",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Khirbet Sir, the guide explanations added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R051",
+    "booking_id": "B104",
+    "visitor_id": "V129",
+    "site_id": "S018",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit was reasonably enjoyable. During my visit to Church of Saint George, Tulkarm, the historical background was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R052",
+    "booking_id": "B106",
+    "visitor_id": "V024",
+    "site_id": "S002",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Church of the Nativity, the cultural heritage was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R053",
+    "booking_id": "B107",
+    "visitor_id": "V173",
+    "site_id": "S049",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Traditional Tomb of Joshua, the cultural heritage made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R054",
+    "booking_id": "B113",
+    "visitor_id": "V141",
+    "site_id": "S049",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Traditional Tomb of Joshua, the guide explanations made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R055",
+    "booking_id": "B115",
+    "visitor_id": "V001",
+    "site_id": "S033",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Al-Sultan Pool, the historical background could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R056",
+    "booking_id": "B119",
+    "visitor_id": "V008",
+    "site_id": "S008",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit was reasonably enjoyable. During my visit to Shrine of Jacob, the local traditions could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R057",
+    "booking_id": "B121",
+    "visitor_id": "V058",
+    "site_id": "S006",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Al-Bireh Church ruins, the guide explanations was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R058",
+    "booking_id": "B124",
+    "visitor_id": "V038",
+    "site_id": "S036",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Qasr al-Khawaja, the architectural details made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R059",
+    "booking_id": "B131",
+    "visitor_id": "V122",
+    "site_id": "S048",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The tour was below my expectations. During my visit to Kur archaeological site, the guide explanations could have been better organized.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R060",
+    "booking_id": "B134",
+    "visitor_id": "V185",
+    "site_id": "S001",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The visit could have been better. During my visit to Al-Aqsa Mosque, the visitor experience did not meet my expectations.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R061",
+    "booking_id": "B137",
+    "visitor_id": "V161",
+    "site_id": "S021",
+    "rating": 5,
+    "comment": "[Synthetic demo review] The visit was absolutely wonderful. During my visit to Church of the Holy Sepulchre, the guide explanations made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R062",
+    "booking_id": "B139",
+    "visitor_id": "V192",
+    "site_id": "S015",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Hisham's Palace, the visitor experience was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R063",
+    "booking_id": "B140",
+    "visitor_id": "V163",
+    "site_id": "S049",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Traditional Tomb of Joshua, the historical background was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R064",
+    "booking_id": "B143",
+    "visitor_id": "V063",
+    "site_id": "S010",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The overall experience was acceptable. During my visit to Cave of Umm Al-Balabil, the visitor experience was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R065",
+    "booking_id": "B145",
+    "visitor_id": "V175",
+    "site_id": "S040",
+    "rating": 5,
+    "comment": "[Synthetic demo review] An excellent heritage tourism experience. During my visit to Khirbat Sufin, the architectural details made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R066",
+    "booking_id": "B147",
+    "visitor_id": "V003",
+    "site_id": "S043",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The overall experience was acceptable. During my visit to Haram al-Rama archaeological site, the cultural heritage could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R067",
+    "booking_id": "B150",
+    "visitor_id": "V099",
+    "site_id": "S013",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Ibrahimi Mosque (Cave of the Patriarchs), the local traditions was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R068",
+    "booking_id": "B156",
+    "visitor_id": "V194",
+    "site_id": "S044",
+    "rating": 1,
+    "comment": "[Synthetic demo review] The tour did not meet my expectations. During my visit to Nabi Yahya Mosque, the local traditions could have been presented more clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R069",
+    "booking_id": "B158",
+    "visitor_id": "V149",
+    "site_id": "S003",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Oak of Mamre, the visitor experience made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R070",
+    "booking_id": "B159",
+    "visitor_id": "V084",
+    "site_id": "S019",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Khirbet Kurkush, the local traditions was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R071",
+    "booking_id": "B162",
+    "visitor_id": "V120",
+    "site_id": "S008",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Shrine of Jacob, the tour organization was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R072",
+    "booking_id": "B164",
+    "visitor_id": "V102",
+    "site_id": "S006",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Al-Bireh Church ruins, the architectural details was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R073",
+    "booking_id": "B166",
+    "visitor_id": "V096",
+    "site_id": "S041",
+    "rating": 5,
+    "comment": "[Synthetic demo review] The visit was absolutely wonderful. During my visit to Church of All Nations, the historical background made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R074",
+    "booking_id": "B167",
+    "visitor_id": "V007",
+    "site_id": "S031",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Church of Mary Magdalene, the architectural details could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R075",
+    "booking_id": "B169",
+    "visitor_id": "V105",
+    "site_id": "S042",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Shepherds' Field Chapel, the architectural details was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R076",
+    "booking_id": "B170",
+    "visitor_id": "V078",
+    "site_id": "S003",
+    "rating": 1,
+    "comment": "[Synthetic demo review] The overall experience was unsatisfactory. During my visit to Oak of Mamre, the architectural details could have been better organized.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R077",
+    "booking_id": "B172",
+    "visitor_id": "V172",
+    "site_id": "S024",
+    "rating": 5,
+    "comment": "[Synthetic demo review] The visit was absolutely wonderful. During my visit to Manara Clock Tower, the guide explanations was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R078",
+    "booking_id": "B177",
+    "visitor_id": "V049",
+    "site_id": "S018",
+    "rating": 5,
+    "comment": "[Synthetic demo review] An excellent heritage tourism experience. During my visit to Church of Saint George, Tulkarm, the visitor experience was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R079",
+    "booking_id": "B179",
+    "visitor_id": "V033",
+    "site_id": "S016",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Shuqba Cave, the visitor experience was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R080",
+    "booking_id": "B180",
+    "visitor_id": "V056",
+    "site_id": "S038",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The overall experience was acceptable. During my visit to Khirbet Beit Jafa, the guide explanations was reasonably presented.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R081",
+    "booking_id": "B181",
+    "visitor_id": "V001",
+    "site_id": "S039",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Traditional Caleb's Tomb, the architectural details added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R082",
+    "booking_id": "B182",
+    "visitor_id": "V065",
+    "site_id": "S035",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit was reasonably enjoyable. During my visit to Nabi Musa, the architectural details could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R083",
+    "booking_id": "B184",
+    "visitor_id": "V045",
+    "site_id": "S002",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The experience needs improvement. During my visit to Church of the Nativity, the guide explanations could have been presented more clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R084",
+    "booking_id": "B186",
+    "visitor_id": "V200",
+    "site_id": "S029",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Deir Sam'an, the visitor experience was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R085",
+    "booking_id": "B187",
+    "visitor_id": "V129",
+    "site_id": "S029",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Deir Sam'an, the local traditions was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R086",
+    "booking_id": "B188",
+    "visitor_id": "V169",
+    "site_id": "S047",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Iraqi Army Martyrs Cemetery, the visitor experience was reasonably presented.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R087",
+    "booking_id": "B189",
+    "visitor_id": "V123",
+    "site_id": "S004",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Al-Khadra Mosque, the educational content was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R088",
+    "booking_id": "B190",
+    "visitor_id": "V183",
+    "site_id": "S032",
+    "rating": 5,
+    "comment": "[Synthetic demo review] This was an outstanding experience. During my visit to Mar Saba Monastery, the tour organization was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R089",
+    "booking_id": "B191",
+    "visitor_id": "V156",
+    "site_id": "S021",
+    "rating": 2,
+    "comment": "[Synthetic demo review] Some parts of the tour were disappointing. During my visit to Church of the Holy Sepulchre, the cultural heritage did not meet my expectations.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R090",
+    "booking_id": "B193",
+    "visitor_id": "V130",
+    "site_id": "S030",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Sanniriya Mosque, the cultural heritage made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R091",
+    "booking_id": "B197",
+    "visitor_id": "V171",
+    "site_id": "S021",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Church of the Holy Sepulchre, the local traditions was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R092",
+    "booking_id": "B198",
+    "visitor_id": "V122",
+    "site_id": "S044",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit was reasonably enjoyable. During my visit to Nabi Yahya Mosque, the tour organization was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R093",
+    "booking_id": "B199",
+    "visitor_id": "V111",
+    "site_id": "S006",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Al-Bireh Church ruins, the visitor experience was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R094",
+    "booking_id": "B200",
+    "visitor_id": "V016",
+    "site_id": "S036",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Qasr al-Khawaja, the educational content was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R095",
+    "booking_id": "B202",
+    "visitor_id": "V080",
+    "site_id": "S039",
+    "rating": 5,
+    "comment": "[Synthetic demo review] An excellent heritage tourism experience. During my visit to Traditional Caleb's Tomb, the cultural heritage added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R096",
+    "booking_id": "B203",
+    "visitor_id": "V169",
+    "site_id": "S010",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Cave of Umm Al-Balabil, the local traditions was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R097",
+    "booking_id": "B205",
+    "visitor_id": "V058",
+    "site_id": "S037",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit was reasonably enjoyable. During my visit to Sanur Citadel, the educational content was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R098",
+    "booking_id": "B206",
+    "visitor_id": "V169",
+    "site_id": "S039",
+    "rating": 5,
+    "comment": "[Synthetic demo review] This was an outstanding experience. During my visit to Traditional Caleb's Tomb, the architectural details added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R099",
+    "booking_id": "B209",
+    "visitor_id": "V037",
+    "site_id": "S005",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Tell es-Sultan, the educational content was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R100",
+    "booking_id": "B210",
+    "visitor_id": "V108",
+    "site_id": "S025",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Monastery of the Temptation, the educational content was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R101",
+    "booking_id": "B211",
+    "visitor_id": "V080",
+    "site_id": "S024",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Manara Clock Tower, the educational content was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R102",
+    "booking_id": "B212",
+    "visitor_id": "V040",
+    "site_id": "S004",
+    "rating": 1,
+    "comment": "[Synthetic demo review] I expected a much better experience. During my visit to Al-Khadra Mosque, the educational content could have been better organized.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R103",
+    "booking_id": "B217",
+    "visitor_id": "V057",
+    "site_id": "S003",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Oak of Mamre, the architectural details was reasonably presented.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R104",
+    "booking_id": "B218",
+    "visitor_id": "V053",
+    "site_id": "S001",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The overall experience was acceptable. During my visit to Al-Aqsa Mosque, the local traditions was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R105",
+    "booking_id": "B219",
+    "visitor_id": "V066",
+    "site_id": "S049",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Traditional Tomb of Joshua, the cultural heritage added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R106",
+    "booking_id": "B220",
+    "visitor_id": "V128",
+    "site_id": "S001",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Al-Aqsa Mosque, the architectural details was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R107",
+    "booking_id": "B222",
+    "visitor_id": "V102",
+    "site_id": "S005",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Tell es-Sultan, the visitor experience was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R108",
+    "booking_id": "B224",
+    "visitor_id": "V104",
+    "site_id": "S037",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Sanur Citadel, the visitor experience added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R109",
+    "booking_id": "B226",
+    "visitor_id": "V093",
+    "site_id": "S045",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Qumran archaeological site, the visitor experience was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R110",
+    "booking_id": "B227",
+    "visitor_id": "V112",
+    "site_id": "S016",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Shuqba Cave, the educational content made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R111",
+    "booking_id": "B229",
+    "visitor_id": "V044",
+    "site_id": "S050",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Khirbet Barthone, the architectural details was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R112",
+    "booking_id": "B231",
+    "visitor_id": "V166",
+    "site_id": "S047",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Iraqi Army Martyrs Cemetery, the educational content made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R113",
+    "booking_id": "B232",
+    "visitor_id": "V066",
+    "site_id": "S010",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Cave of Umm Al-Balabil, the historical background was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R114",
+    "booking_id": "B235",
+    "visitor_id": "V081",
+    "site_id": "S041",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Church of All Nations, the local traditions added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R115",
+    "booking_id": "B236",
+    "visitor_id": "V114",
+    "site_id": "S031",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Church of Mary Magdalene, the tour organization added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R116",
+    "booking_id": "B240",
+    "visitor_id": "V149",
+    "site_id": "S030",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Sanniriya Mosque, the architectural details added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R117",
+    "booking_id": "B241",
+    "visitor_id": "V155",
+    "site_id": "S021",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Church of the Holy Sepulchre, the guide explanations was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R118",
+    "booking_id": "B242",
+    "visitor_id": "V116",
+    "site_id": "S004",
+    "rating": 5,
+    "comment": "[Synthetic demo review] This was an outstanding experience. During my visit to Al-Khadra Mosque, the historical background was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R119",
+    "booking_id": "B243",
+    "visitor_id": "V166",
+    "site_id": "S033",
+    "rating": 5,
+    "comment": "[Synthetic demo review] The visit was absolutely wonderful. During my visit to Al-Sultan Pool, the cultural heritage was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R120",
+    "booking_id": "B244",
+    "visitor_id": "V113",
+    "site_id": "S046",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Al Ain Mosque, the tour organization made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R121",
+    "booking_id": "B248",
+    "visitor_id": "V065",
+    "site_id": "S019",
+    "rating": 5,
+    "comment": "[Synthetic demo review] The visit was absolutely wonderful. During my visit to Khirbet Kurkush, the local traditions added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R122",
+    "booking_id": "B250",
+    "visitor_id": "V179",
+    "site_id": "S042",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The visit could have been better. During my visit to Shepherds' Field Chapel, the tour organization could have been presented more clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R123",
+    "booking_id": "B254",
+    "visitor_id": "V055",
+    "site_id": "S012",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The overall experience was acceptable. During my visit to Church of St. Catherine, the cultural heritage was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R124",
+    "booking_id": "B258",
+    "visitor_id": "V042",
+    "site_id": "S010",
+    "rating": 1,
+    "comment": "[Synthetic demo review] I expected a much better experience. During my visit to Cave of Umm Al-Balabil, the cultural heritage could have been better organized.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R125",
+    "booking_id": "B261",
+    "visitor_id": "V192",
+    "site_id": "S049",
+    "rating": 5,
+    "comment": "[Synthetic demo review] This was an outstanding experience. During my visit to Traditional Tomb of Joshua, the visitor experience made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R126",
+    "booking_id": "B264",
+    "visitor_id": "V052",
+    "site_id": "S011",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The visit could have been better. During my visit to Dome of the Rock, the tour organization could have been better organized.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R127",
+    "booking_id": "B265",
+    "visitor_id": "V124",
+    "site_id": "S042",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The visit could have been better. During my visit to Shepherds' Field Chapel, the historical background did not meet my expectations.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R128",
+    "booking_id": "B266",
+    "visitor_id": "V133",
+    "site_id": "S046",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The tour was below my expectations. During my visit to Al Ain Mosque, the architectural details could have been better organized.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R129",
+    "booking_id": "B267",
+    "visitor_id": "V042",
+    "site_id": "S049",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Traditional Tomb of Joshua, the educational content was reasonably presented.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R130",
+    "booking_id": "B270",
+    "visitor_id": "V099",
+    "site_id": "S016",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Shuqba Cave, the architectural details added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R131",
+    "booking_id": "B273",
+    "visitor_id": "V036",
+    "site_id": "S045",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The experience needs improvement. During my visit to Qumran archaeological site, the educational content could have been presented more clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R132",
+    "booking_id": "B274",
+    "visitor_id": "V005",
+    "site_id": "S006",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Al-Bireh Church ruins, the guide explanations could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R133",
+    "booking_id": "B276",
+    "visitor_id": "V078",
+    "site_id": "S016",
+    "rating": 5,
+    "comment": "[Synthetic demo review] An excellent heritage tourism experience. During my visit to Shuqba Cave, the guide explanations added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R134",
+    "booking_id": "B277",
+    "visitor_id": "V164",
+    "site_id": "S027",
+    "rating": 1,
+    "comment": "[Synthetic demo review] The tour did not meet my expectations. During my visit to Fatima Khatun Mosque, the educational content could have been presented more clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R135",
+    "booking_id": "B278",
+    "visitor_id": "V153",
+    "site_id": "S032",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Mar Saba Monastery, the local traditions added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R136",
+    "booking_id": "B279",
+    "visitor_id": "V037",
+    "site_id": "S046",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Al Ain Mosque, the architectural details was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R137",
+    "booking_id": "B289",
+    "visitor_id": "V076",
+    "site_id": "S003",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The experience needs improvement. During my visit to Oak of Mamre, the historical background needed more attention.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R138",
+    "booking_id": "B291",
+    "visitor_id": "V122",
+    "site_id": "S035",
+    "rating": 5,
+    "comment": "[Synthetic demo review] An excellent heritage tourism experience. During my visit to Nabi Musa, the tour organization added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R139",
+    "booking_id": "B294",
+    "visitor_id": "V113",
+    "site_id": "S048",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The tour was below my expectations. During my visit to Kur archaeological site, the educational content could have been presented more clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R140",
+    "booking_id": "B297",
+    "visitor_id": "V047",
+    "site_id": "S039",
+    "rating": 5,
+    "comment": "[Synthetic demo review] An excellent heritage tourism experience. During my visit to Traditional Caleb's Tomb, the cultural heritage was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R141",
+    "booking_id": "B302",
+    "visitor_id": "V132",
+    "site_id": "S024",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Manara Clock Tower, the architectural details was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R142",
+    "booking_id": "B303",
+    "visitor_id": "V174",
+    "site_id": "S039",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Traditional Caleb's Tomb, the visitor experience was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R143",
+    "booking_id": "B306",
+    "visitor_id": "V096",
+    "site_id": "S024",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The experience needs improvement. During my visit to Manara Clock Tower, the guide explanations did not meet my expectations.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R144",
+    "booking_id": "B311",
+    "visitor_id": "V126",
+    "site_id": "S045",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Qumran archaeological site, the cultural heritage made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R145",
+    "booking_id": "B312",
+    "visitor_id": "V116",
+    "site_id": "S005",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Tell es-Sultan, the tour organization made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R146",
+    "booking_id": "B313",
+    "visitor_id": "V082",
+    "site_id": "S044",
+    "rating": 5,
+    "comment": "[Synthetic demo review] This was an outstanding experience. During my visit to Nabi Yahya Mosque, the guide explanations was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R147",
+    "booking_id": "B314",
+    "visitor_id": "V139",
+    "site_id": "S036",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Qasr al-Khawaja, the cultural heritage made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R148",
+    "booking_id": "B315",
+    "visitor_id": "V182",
+    "site_id": "S046",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Al Ain Mosque, the tour organization could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R149",
+    "booking_id": "B317",
+    "visitor_id": "V093",
+    "site_id": "S002",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The overall experience was acceptable. During my visit to Church of the Nativity, the guide explanations was reasonably presented.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R150",
+    "booking_id": "B323",
+    "visitor_id": "V015",
+    "site_id": "S033",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Al-Sultan Pool, the guide explanations made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R151",
+    "booking_id": "B324",
+    "visitor_id": "V043",
+    "site_id": "S020",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The visit could have been better. During my visit to Khirbet Sir, the historical background did not meet my expectations.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R152",
+    "booking_id": "B327",
+    "visitor_id": "V137",
+    "site_id": "S040",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Khirbat Sufin, the educational content was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R153",
+    "booking_id": "B329",
+    "visitor_id": "V011",
+    "site_id": "S037",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Sanur Citadel, the educational content was reasonably presented.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R154",
+    "booking_id": "B330",
+    "visitor_id": "V198",
+    "site_id": "S042",
+    "rating": 5,
+    "comment": "[Synthetic demo review] An excellent heritage tourism experience. During my visit to Shepherds' Field Chapel, the visitor experience added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R155",
+    "booking_id": "B331",
+    "visitor_id": "V147",
+    "site_id": "S050",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Khirbet Barthone, the local traditions made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R156",
+    "booking_id": "B337",
+    "visitor_id": "V034",
+    "site_id": "S026",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to St. George Church ruins, Taybeh, the cultural heritage made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R157",
+    "booking_id": "B339",
+    "visitor_id": "V064",
+    "site_id": "S029",
+    "rating": 5,
+    "comment": "[Synthetic demo review] The visit was absolutely wonderful. During my visit to Deir Sam'an, the visitor experience added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R158",
+    "booking_id": "B340",
+    "visitor_id": "V099",
+    "site_id": "S019",
+    "rating": 5,
+    "comment": "[Synthetic demo review] This was an outstanding experience. During my visit to Khirbet Kurkush, the guide explanations was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R159",
+    "booking_id": "B341",
+    "visitor_id": "V148",
+    "site_id": "S021",
+    "rating": 5,
+    "comment": "[Synthetic demo review] An excellent heritage tourism experience. During my visit to Church of the Holy Sepulchre, the cultural heritage made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R160",
+    "booking_id": "B344",
+    "visitor_id": "V056",
+    "site_id": "S016",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Shuqba Cave, the guide explanations was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R161",
+    "booking_id": "B345",
+    "visitor_id": "V127",
+    "site_id": "S019",
+    "rating": 5,
+    "comment": "[Synthetic demo review] An excellent heritage tourism experience. During my visit to Khirbet Kurkush, the local traditions was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R162",
+    "booking_id": "B350",
+    "visitor_id": "V175",
+    "site_id": "S040",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Khirbat Sufin, the educational content was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R163",
+    "booking_id": "B353",
+    "visitor_id": "V011",
+    "site_id": "S033",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Al-Sultan Pool, the guide explanations added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R164",
+    "booking_id": "B358",
+    "visitor_id": "V005",
+    "site_id": "S031",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Church of Mary Magdalene, the tour organization was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R165",
+    "booking_id": "B359",
+    "visitor_id": "V150",
+    "site_id": "S027",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The overall experience was acceptable. During my visit to Fatima Khatun Mosque, the visitor experience was reasonably presented.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R166",
+    "booking_id": "B360",
+    "visitor_id": "V122",
+    "site_id": "S039",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The overall experience was acceptable. During my visit to Traditional Caleb's Tomb, the local traditions could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R167",
+    "booking_id": "B362",
+    "visitor_id": "V175",
+    "site_id": "S010",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The overall experience was acceptable. During my visit to Cave of Umm Al-Balabil, the guide explanations could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R168",
+    "booking_id": "B365",
+    "visitor_id": "V187",
+    "site_id": "S048",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Kur archaeological site, the cultural heritage was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R169",
+    "booking_id": "B372",
+    "visitor_id": "V144",
+    "site_id": "S023",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Sheikh Ali al-Bakka Mosque, the educational content was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R170",
+    "booking_id": "B377",
+    "visitor_id": "V179",
+    "site_id": "S036",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The visit could have been better. During my visit to Qasr al-Khawaja, the historical background could have been presented more clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R171",
+    "booking_id": "B378",
+    "visitor_id": "V190",
+    "site_id": "S040",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Khirbat Sufin, the cultural heritage made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R172",
+    "booking_id": "B379",
+    "visitor_id": "V136",
+    "site_id": "S043",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The visit could have been better. During my visit to Haram al-Rama archaeological site, the guide explanations could have been better organized.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R173",
+    "booking_id": "B381",
+    "visitor_id": "V175",
+    "site_id": "S007",
+    "rating": 5,
+    "comment": "[Synthetic demo review] This was an outstanding experience. During my visit to Khirbat Bal'ame, the guide explanations made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R174",
+    "booking_id": "B382",
+    "visitor_id": "V168",
+    "site_id": "S027",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The tour was below my expectations. During my visit to Fatima Khatun Mosque, the educational content could have been better organized.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R175",
+    "booking_id": "B383",
+    "visitor_id": "V074",
+    "site_id": "S049",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Traditional Tomb of Joshua, the cultural heritage was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R176",
+    "booking_id": "B384",
+    "visitor_id": "V023",
+    "site_id": "S050",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Khirbet Barthone, the visitor experience added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R177",
+    "booking_id": "B386",
+    "visitor_id": "V048",
+    "site_id": "S032",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Mar Saba Monastery, the educational content was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R178",
+    "booking_id": "B389",
+    "visitor_id": "V050",
+    "site_id": "S018",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Church of Saint George, Tulkarm, the guide explanations was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R179",
+    "booking_id": "B390",
+    "visitor_id": "V118",
+    "site_id": "S047",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Iraqi Army Martyrs Cemetery, the educational content added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R180",
+    "booking_id": "B391",
+    "visitor_id": "V087",
+    "site_id": "S048",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Kur archaeological site, the tour organization was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R181",
+    "booking_id": "B393",
+    "visitor_id": "V103",
+    "site_id": "S006",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Al-Bireh Church ruins, the historical background was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R182",
+    "booking_id": "B397",
+    "visitor_id": "V061",
+    "site_id": "S045",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Qumran archaeological site, the local traditions was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R183",
+    "booking_id": "B399",
+    "visitor_id": "V031",
+    "site_id": "S045",
+    "rating": 1,
+    "comment": "[Synthetic demo review] The visit was disappointing. During my visit to Qumran archaeological site, the historical background needed more attention.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R184",
+    "booking_id": "B402",
+    "visitor_id": "V138",
+    "site_id": "S049",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Traditional Tomb of Joshua, the guide explanations was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R185",
+    "booking_id": "B403",
+    "visitor_id": "V115",
+    "site_id": "S034",
+    "rating": 5,
+    "comment": "[Synthetic demo review] The visit was absolutely wonderful. During my visit to Al-Nimr Palace, the cultural heritage added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R186",
+    "booking_id": "B404",
+    "visitor_id": "V141",
+    "site_id": "S004",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit was reasonably enjoyable. During my visit to Al-Khadra Mosque, the local traditions was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R187",
+    "booking_id": "B405",
+    "visitor_id": "V084",
+    "site_id": "S011",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Dome of the Rock, the visitor experience added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R188",
+    "booking_id": "B410",
+    "visitor_id": "V191",
+    "site_id": "S001",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Al-Aqsa Mosque, the tour organization added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R189",
+    "booking_id": "B411",
+    "visitor_id": "V109",
+    "site_id": "S003",
+    "rating": 2,
+    "comment": "[Synthetic demo review] Some parts of the tour were disappointing. During my visit to Oak of Mamre, the cultural heritage did not meet my expectations.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R190",
+    "booking_id": "B412",
+    "visitor_id": "V016",
+    "site_id": "S035",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Nabi Musa, the architectural details could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R191",
+    "booking_id": "B416",
+    "visitor_id": "V046",
+    "site_id": "S008",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Shrine of Jacob, the educational content was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R192",
+    "booking_id": "B419",
+    "visitor_id": "V064",
+    "site_id": "S015",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Hisham's Palace, the educational content could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R193",
+    "booking_id": "B421",
+    "visitor_id": "V197",
+    "site_id": "S040",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Khirbat Sufin, the educational content could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R194",
+    "booking_id": "B422",
+    "visitor_id": "V026",
+    "site_id": "S005",
+    "rating": 5,
+    "comment": "[Synthetic demo review] The visit was absolutely wonderful. During my visit to Tell es-Sultan, the tour organization was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R195",
+    "booking_id": "B424",
+    "visitor_id": "V139",
+    "site_id": "S015",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Hisham's Palace, the historical background could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R196",
+    "booking_id": "B430",
+    "visitor_id": "V082",
+    "site_id": "S034",
+    "rating": 5,
+    "comment": "[Synthetic demo review] This was an outstanding experience. During my visit to Al-Nimr Palace, the visitor experience added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R197",
+    "booking_id": "B432",
+    "visitor_id": "V058",
+    "site_id": "S016",
+    "rating": 5,
+    "comment": "[Synthetic demo review] The visit was absolutely wonderful. During my visit to Shuqba Cave, the educational content was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R198",
+    "booking_id": "B433",
+    "visitor_id": "V015",
+    "site_id": "S030",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Sanniriya Mosque, the architectural details was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R199",
+    "booking_id": "B435",
+    "visitor_id": "V021",
+    "site_id": "S042",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Shepherds' Field Chapel, the historical background was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R200",
+    "booking_id": "B437",
+    "visitor_id": "V173",
+    "site_id": "S025",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Monastery of the Temptation, the local traditions was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R201",
+    "booking_id": "B438",
+    "visitor_id": "V151",
+    "site_id": "S049",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The experience needs improvement. During my visit to Traditional Tomb of Joshua, the visitor experience could have been better organized.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R202",
+    "booking_id": "B439",
+    "visitor_id": "V078",
+    "site_id": "S022",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Solomon's Pools, the visitor experience was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R203",
+    "booking_id": "B440",
+    "visitor_id": "V031",
+    "site_id": "S048",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The tour was below my expectations. During my visit to Kur archaeological site, the historical background could have been better organized.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R204",
+    "booking_id": "B443",
+    "visitor_id": "V132",
+    "site_id": "S024",
+    "rating": 2,
+    "comment": "[Synthetic demo review] Some parts of the tour were disappointing. During my visit to Manara Clock Tower, the guide explanations needed more attention.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R205",
+    "booking_id": "B445",
+    "visitor_id": "V106",
+    "site_id": "S021",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Church of the Holy Sepulchre, the cultural heritage added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R206",
+    "booking_id": "B447",
+    "visitor_id": "V040",
+    "site_id": "S019",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The overall experience was acceptable. During my visit to Khirbet Kurkush, the guide explanations was reasonably presented.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R207",
+    "booking_id": "B450",
+    "visitor_id": "V044",
+    "site_id": "S030",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Sanniriya Mosque, the architectural details was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R208",
+    "booking_id": "B451",
+    "visitor_id": "V140",
+    "site_id": "S047",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit had both strengths and weaknesses. During my visit to Iraqi Army Martyrs Cemetery, the local traditions was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R209",
+    "booking_id": "B452",
+    "visitor_id": "V009",
+    "site_id": "S034",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Al-Nimr Palace, the local traditions made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R210",
+    "booking_id": "B453",
+    "visitor_id": "V002",
+    "site_id": "S049",
+    "rating": 4,
+    "comment": "[Synthetic demo review] I really enjoyed the heritage tour. During my visit to Traditional Tomb of Joshua, the visitor experience was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R211",
+    "booking_id": "B454",
+    "visitor_id": "V182",
+    "site_id": "S005",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Tell es-Sultan, the tour organization added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R212",
+    "booking_id": "B458",
+    "visitor_id": "V129",
+    "site_id": "S002",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The experience needs improvement. During my visit to Church of the Nativity, the educational content did not meet my expectations.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R213",
+    "booking_id": "B459",
+    "visitor_id": "V135",
+    "site_id": "S007",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Khirbat Bal'ame, the guide explanations was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R214",
+    "booking_id": "B462",
+    "visitor_id": "V063",
+    "site_id": "S037",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The overall experience was acceptable. During my visit to Sanur Citadel, the cultural heritage was acceptable overall.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R215",
+    "booking_id": "B464",
+    "visitor_id": "V097",
+    "site_id": "S025",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Monastery of the Temptation, the visitor experience was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R216",
+    "booking_id": "B466",
+    "visitor_id": "V085",
+    "site_id": "S042",
+    "rating": 2,
+    "comment": "[Synthetic demo review] The tour was below my expectations. During my visit to Shepherds' Field Chapel, the guide explanations needed more attention.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R217",
+    "booking_id": "B467",
+    "visitor_id": "V055",
+    "site_id": "S015",
+    "rating": 5,
+    "comment": "[Synthetic demo review] An excellent heritage tourism experience. During my visit to Hisham's Palace, the tour organization added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R218",
+    "booking_id": "B468",
+    "visitor_id": "V176",
+    "site_id": "S005",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Tell es-Sultan, the guide explanations was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R219",
+    "booking_id": "B469",
+    "visitor_id": "V081",
+    "site_id": "S012",
+    "rating": 5,
+    "comment": "[Synthetic demo review] This was an outstanding experience. During my visit to Church of St. Catherine, the guide explanations was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R220",
+    "booking_id": "B472",
+    "visitor_id": "V139",
+    "site_id": "S044",
+    "rating": 3,
+    "comment": "[Synthetic demo review] The visit was reasonably enjoyable. During my visit to Nabi Yahya Mosque, the educational content could have been explained further.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R221",
+    "booking_id": "B474",
+    "visitor_id": "V026",
+    "site_id": "S004",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Al-Khadra Mosque, the tour organization was interesting in some parts.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R222",
+    "booking_id": "B475",
+    "visitor_id": "V155",
+    "site_id": "S022",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Solomon's Pools, the local traditions was reasonably presented.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R223",
+    "booking_id": "B476",
+    "visitor_id": "V070",
+    "site_id": "S041",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Church of All Nations, the educational content was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R224",
+    "booking_id": "B477",
+    "visitor_id": "V142",
+    "site_id": "S023",
+    "rating": 3,
+    "comment": "[Synthetic demo review] It was an interesting but average tour. During my visit to Sheikh Ali al-Bakka Mosque, the local traditions was reasonably presented.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R225",
+    "booking_id": "B482",
+    "visitor_id": "V093",
+    "site_id": "S029",
+    "rating": 5,
+    "comment": "[Synthetic demo review] This was an outstanding experience. During my visit to Deir Sam'an, the local traditions made the visit more enjoyable.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R226",
+    "booking_id": "B484",
+    "visitor_id": "V007",
+    "site_id": "S007",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Khirbat Bal'ame, the architectural details was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R227",
+    "booking_id": "B485",
+    "visitor_id": "V154",
+    "site_id": "S039",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Traditional Caleb's Tomb, the guide explanations added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R228",
+    "booking_id": "B486",
+    "visitor_id": "V106",
+    "site_id": "S019",
+    "rating": 4,
+    "comment": "[Synthetic demo review] This was a memorable cultural experience. During my visit to Khirbet Kurkush, the architectural details was particularly interesting.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R229",
+    "booking_id": "B490",
+    "visitor_id": "V108",
+    "site_id": "S018",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The visit was informative and enjoyable. During my visit to Church of Saint George, Tulkarm, the visitor experience was a memorable part of the tour.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R230",
+    "booking_id": "B492",
+    "visitor_id": "V158",
+    "site_id": "S039",
+    "rating": 5,
+    "comment": "[Synthetic demo review] I thoroughly enjoyed this cultural tour. During my visit to Traditional Caleb's Tomb, the cultural heritage added value to the experience.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R231",
+    "booking_id": "B499",
+    "visitor_id": "V094",
+    "site_id": "S026",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to St. George Church ruins, Taybeh, the architectural details was presented clearly.",
+    "data_origin": "synthetic"
+  },
+  {
+    "review_id": "R232",
+    "booking_id": "B500",
+    "visitor_id": "V140",
+    "site_id": "S038",
+    "rating": 4,
+    "comment": "[Synthetic demo review] The tour exceeded most of my expectations. During my visit to Khirbet Beit Jafa, the architectural details was particularly interesting.",
+    "data_origin": "synthetic"
+  }
+]
